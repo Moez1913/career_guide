@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # CareerGuidePro
 
 CareerGuidePro is a modern web application designed to help users unlock their true potential by providing expert career advice, skill-building workshops, and networking opportunities. Built with React and Firebase, it offers a seamless and secure experience for users seeking to advance their professional journey.
@@ -58,4 +58,5 @@ Empowering your career journey!
 ## Live Link
 
 [View CareerGuidePro Live](http://famous-idea.surge.sh/)
->>>>>>> fc5e345 (testing git repo)
+
+
