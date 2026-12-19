@@ -1,3 +1,4 @@
+import axios from 'axios';
 import React from 'react';
 import { Helmet } from 'react-helmet';
 
@@ -26,6 +27,10 @@ const blogs = [
 ];
 
 const BlogPage = () => {
+ const res=axios.get('http://localhost:5000/user')
+ .then(res=>{
+  console.log(res.data)
+ })
   return (
     <>
       <Helmet>
