@@ -26,4 +26,4 @@ Empowering your career journey!
 
 ## Live Link
 
-[View CareerGuidePro Live](http://famous-idea.surge.sh/)
+[View CareerGuidePro Live](https://career-counceling.web.app/)
